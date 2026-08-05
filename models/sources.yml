@@ -1,0 +1,28 @@
+version: 2
+
+sources:
+  - name: dbt_learning
+    description: "Source tables for DBT learning project."
+
+    database: workspace
+    schema: DBT_LEARNING
+
+    tables:
+      - name: employee
+        description: "Employee master table."
+
+        columns:
+          - name: id
+            description: "Unique identifier for each employee."
+
+          - name: name
+            description: "Name of the employee."
+      - name: salary
+        description: "Salary table."
+
+        columns:
+          - name: id
+            description: "Unique identifier for each employee."
+
+          - name: Amount
+            description: "Salary Amount"
